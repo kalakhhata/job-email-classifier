@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Job Email Classifier</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h2>📧 Job Email Classifier</h2>
+
+    <button id="scanBtn">Scan Emails</button>
+
+    <div id="summary">
+      <div class="badge interview">Interviews: <span id="interviewCount">0</span></div>
+      <div class="badge rejection">Rejections: <span id="rejectionCount">0</span></div>
+      <div class="badge neutral">Neutral: <span id="neutralCount">0</span></div>
+    </div>
+
+    <ul id="emailList"></ul>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

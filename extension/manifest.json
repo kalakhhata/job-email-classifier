@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Job Email Classifier",
+  "description": "Classifies job-related emails into Interview, Rejection, or Neutral.",
+  "version": "1.0",
+  "permissions": ["identity"],
+  "oauth2": {
+    "client_id": "772236561895-ce9j8ifo5ik2schfoq8dms1md7emosfe.apps.googleusercontent.com",
+    "scopes": ["https://www.googleapis.com/auth/gmail.readonly"]
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
